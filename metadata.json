@@ -1,0 +1,6 @@
+{
+  "name": "Beatbook",
+  "description": "A global music gaming scrapbook featuring real artist photography, virtual photocards, Find the Objects, bias upgrades, friend challenges, seasonal events, Friday Gala specials, and full offline/online sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
